@@ -12,6 +12,7 @@
 | [0088-merge-sorted-array](https://github.com/Arunkumar7288/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/Arunkumar7288/Leetcode/tree/master/0136-single-number) |
 | [0204-count-primes](https://github.com/Arunkumar7288/Leetcode/tree/master/0204-count-primes) |
+| [0217-contains-duplicate](https://github.com/Arunkumar7288/Leetcode/tree/master/0217-contains-duplicate) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Arunkumar7288/Leetcode/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1672-richest-customer-wealth](https://github.com/Arunkumar7288/Leetcode/tree/master/1672-richest-customer-wealth) |
 ## Matrix
@@ -43,6 +44,7 @@
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/Arunkumar7288/Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0205-isomorphic-strings](https://github.com/Arunkumar7288/Leetcode/tree/master/0205-isomorphic-strings) |
+| [0217-contains-duplicate](https://github.com/Arunkumar7288/Leetcode/tree/master/0217-contains-duplicate) |
 ## String
 |  |
 | ------- |
@@ -55,6 +57,7 @@
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Arunkumar7288/Leetcode/tree/master/0088-merge-sorted-array) |
+| [0217-contains-duplicate](https://github.com/Arunkumar7288/Leetcode/tree/master/0217-contains-duplicate) |
 ## Divide and Conquer
 |  |
 | ------- |
