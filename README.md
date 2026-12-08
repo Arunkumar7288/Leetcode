@@ -90,6 +90,7 @@
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/Arunkumar7288/Leetcode/tree/master/0007-reverse-integer) |
 | [0204-count-primes](https://github.com/Arunkumar7288/Leetcode/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/Arunkumar7288/Leetcode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Arunkumar7288/Leetcode/tree/master/0268-missing-number) |
