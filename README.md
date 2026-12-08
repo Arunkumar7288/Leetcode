@@ -33,4 +33,9 @@
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/Arunkumar7288/Leetcode/tree/master/0073-set-matrix-zeroes) |
+| [0205-isomorphic-strings](https://github.com/Arunkumar7288/Leetcode/tree/master/0205-isomorphic-strings) |
+## String
+|  |
+| ------- |
+| [0205-isomorphic-strings](https://github.com/Arunkumar7288/Leetcode/tree/master/0205-isomorphic-strings) |
 <!---LeetCode Topics End-->
